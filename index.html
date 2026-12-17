@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apzem | Music Producer & Beatmaker</title>
+<meta name="description" content="Official website of Apzem, an independent music producer and beatmaker from Odisha, India.">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{
+  colors:{ink:'#050505',card:'#0c0c0e',line:'#1c1c20'},
+  fontFamily:{sans:['Inter','system-ui','sans-serif'],display:['"Space Grotesk"','Inter','sans-serif']}
+}}}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style type="text/tailwindcss">
+  html{scroll-behavior:smooth;color-scheme:dark}
+  section{scroll-margin-top:4rem}
+  .wrap{@apply mx-auto max-w-5xl px-5}
+  .sec{@apply py-24 border-t border-line}
+  .eyebrow{@apply text-sm font-medium text-zinc-500 mb-3}
+  .h2{@apply font-display text-3xl sm:text-4xl font-bold text-white}
+  .card{@apply rounded-2xl border border-line bg-card}
+  .btn{@apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition}
+  .btn-w{@apply btn bg-white text-black hover:bg-zinc-200}
+  .btn-d{@apply btn border border-line bg-card text-white hover:border-zinc-500}
+  .field{@apply w-full rounded-xl border border-line bg-ink px-4 py-3 text-base text-white placeholder-zinc-600 focus:border-zinc-500 focus:outline-none}
+  :focus-visible{outline:2px solid #fff;outline-offset:3px}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="bg-ink font-sans text-zinc-400 antialiased overflow-x-hidden">
+
+<!-- Logo: defined once, reused everywhere -->
+<svg xmlns="http://www.w3.org/2000/svg" class="hidden">
+  <symbol id="logo" viewBox="150 501 956 237">
+    <path fill="currentColor" d="M150 684 283 501 412 684H366L283 568 201 684Z M283 632 320 684H247Z"/>
+    <path fill="currentColor" fill-rule="evenodd" d="M415 553H445V562C458 552 475 547 495 547C540 547 570 577 570 617S540 687 495 687C475 687 458 682 445 672V738H415Z M445 617C445 641 466 660 492 660S540 641 540 617 519 574 492 574 445 593 445 617Z"/>
+    <path fill="currentColor" d="M583 551H708V576L608 659H708V684H569V659L670 576H583Z"/>
+    <path fill="currentColor" d="M862 628H743C747 649 765 661 790 661C807 661 820 654 828 641H855C843 669 819 687 788 687C744 687 713 657 713 617S744 547 788 547 862 577 862 617Z M743 603H832C827 584 810 573 788 573S748 584 743 603Z"/>
+    <path fill="currentColor" d="M878 553H907V566C918 554 933 547 952 547C974 547 989 556 997 571C1009 556 1027 547 1048 547C1084 547 1106 571 1106 610V684H1076V614C1076 588 1063 574 1042 574C1020 574 1007 590 1007 616V684H977V614C977 588 964 574 943 574C921 574 908 590 908 616V684H878Z"/>
+  </symbol>
+</svg>
+
+<header class="fixed inset-x-0 top-0 z-50 border-b border-line bg-ink/80 backdrop-blur">
+  <div class="wrap flex h-16 items-center justify-between">
+    <a href="#home" aria-label="Apzem home" class="text-white"><svg class="h-7 w-[113px]"><use href="#logo"/></svg></a>
+    <nav class="hidden md:flex items-center gap-8 text-sm">
+      <a href="#home" class="hover:text-white">Home</a>
+      <a href="#about" class="hover:text-white">About Me</a>
+      <a href="#music" class="hover:text-white">Music</a>
+      <a href="#connect" class="btn-w !py-2">Connect</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden h-10 w-10 text-xl text-white" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+  <nav id="menu" class="hidden md:hidden border-t border-line px-5 py-4 text-white">
+    <a href="#home" class="block py-2">Home</a>
+    <a href="#about" class="block py-2">About Me</a>
+    <a href="#music" class="block py-2">Music</a>
+    <a href="#connect" class="btn-w mt-3 w-full">Connect</a>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="relative flex min-h-screen items-center justify-center px-5 pt-16 text-center">
+  <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_45%_at_50%_42%,rgba(255,255,255,.09),transparent_70%)]"></div>
+  <div class="relative">
+    <h1 class="text-white"><span class="sr-only">Apzem</span><svg class="mx-auto w-[min(82vw,480px)] aspect-[956/237]" aria-hidden="true"><use href="#logo"/></svg></h1>
+    <p class="mx-auto mt-8 max-w-xl text-base sm:text-lg">Original instrumental productions across Trap, Reggaeton, Pop, EDM, Hip Hop, Techno and Experimental music.</p>
+    <div class="mt-9 flex flex-wrap justify-center gap-3">
+      <a href="#music" class="btn-w"><i class="fa-solid fa-play"></i>Stream Music</a>
+      <a href="#connect" class="btn-d">Connect</a>
+    </div>
+    <div class="mt-12 flex justify-center gap-8 text-2xl">
+      <a href="https://open.spotify.com/artist/6fDo8nE08PFEbAQFVd2kND?si=jmUAv2iVQSyHvQpWRP1kkw" target="_blank" rel="noopener" aria-label="Spotify" class="hover:text-white"><i class="fa-brands fa-spotify"></i></a>
+      <a href="http://www.youtube.com/@apzem.mp3" target="_blank" rel="noopener" aria-label="YouTube" class="hover:text-white"><i class="fa-brands fa-youtube"></i></a>
+      <a href="https://www.instagram.com/apzem.mp3" target="_blank" rel="noopener" aria-label="Instagram" class="hover:text-white"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="sec">
+  <div class="mx-auto max-w-3xl px-5 text-center">
+    <p class="eyebrow">About Me</p>
+    <h2 class="h2">Independent Producer & Beatmaker</h2>
+    <p class="mt-7 text-lg leading-relaxed">Apzem is an independent music producer and beatmaker based in Odisha, India. He shares his original instrumental productions across platforms like YouTube, Spotify, and Instagram. His music ranges from Trap and Reggaeton to Pop, EDM, Hip Hop, Techno and Experimental, making his sound as versatile as his taste in music.</p>
+    <h3 class="mt-10 mb-4 text-sm font-medium text-zinc-500">Genres & Styles</h3>
+    <ul class="flex flex-wrap justify-center gap-2 text-sm text-zinc-200 [&>li]:rounded-full [&>li]:border [&>li]:border-line [&>li]:bg-card [&>li]:px-4 [&>li]:py-2">
+      <li>Trap</li><li>Reggaeton</li><li>Pop</li><li>EDM</li><li>Hip Hop</li><li>Techno</li><li>Experimental</li>
+    </ul>
+  </div>
+</section>
+
+<section id="music" class="sec">
+  <div class="wrap">
+    <div class="mb-8 flex flex-wrap items-end justify-between gap-4">
+      <div><p class="eyebrow">Music</p><h2 class="h2">Latest Releases</h2></div>
+      <a href="https://open.spotify.com/artist/6fDo8nE08PFEbAQFVd2kND" target="_blank" rel="noopener" class="text-sm text-white hover:underline">Open artist profile on Spotify</a>
+    </div>
+    <iframe title="Apzem on Spotify" class="w-full rounded-xl" height="352" frameborder="0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" src="https://open.spotify.com/embed/artist/6fDo8nE08PFEbAQFVd2kND?utm_source=generator&theme=0"></iframe>
+    <div class="card mt-5 flex flex-col gap-5 p-6 sm:flex-row sm:items-center sm:justify-between">
+      <div><h3 class="font-display text-xl font-bold text-white">More beats on YouTube</h3><p class="mt-1 text-sm">Original instrumentals and beat releases.</p></div>
+      <a href="http://www.youtube.com/@apzem.mp3" target="_blank" rel="noopener" class="btn-w shrink-0"><i class="fa-brands fa-youtube"></i>Watch @apzem.mp3</a>
+    </div>
+  </div>
+</section>
+
+<section id="connect" class="sec">
+  <div class="wrap">
+    <div class="text-center"><p class="eyebrow">Connect</p><h2 class="h2">Official Channels</h2></div>
+    <div class="mt-10 grid gap-4 sm:grid-cols-3 text-center">
+      <a href="https://open.spotify.com/artist/6fDo8nE08PFEbAQFVd2kND?si=jmUAv2iVQSyHvQpWRP1kkw" target="_blank" rel="noopener" class="card p-7 transition hover:border-zinc-500"><i class="fa-brands fa-spotify text-3xl text-white"></i><h3 class="mt-4 font-display font-bold text-white">Spotify</h3><p class="text-sm">Stream the releases</p></a>
+      <a href="http://www.youtube.com/@apzem.mp3" target="_blank" rel="noopener" class="card p-7 transition hover:border-zinc-500"><i class="fa-brands fa-youtube text-3xl text-white"></i><h3 class="mt-4 font-display font-bold text-white">YouTube</h3><p class="text-sm">Beats and instrumentals</p></a>
+      <a href="https://www.instagram.com/apzem.mp3" target="_blank" rel="noopener" class="card p-7 transition hover:border-zinc-500"><i class="fa-brands fa-instagram text-3xl text-white"></i><h3 class="mt-4 font-display font-bold text-white">Instagram</h3><p class="text-sm">Updates and clips</p></a>
+    </div>
+
+    <div class="card mx-auto mt-6 max-w-2xl p-6 sm:p-8">
+      <h3 class="mb-5 font-display text-xl font-bold text-white">Send a message</h3>
+      <form id="form" class="space-y-4">
+        <div class="grid gap-4 sm:grid-cols-2">
+          <input class="field" name="name" placeholder="Name" aria-label="Name" autocomplete="name" required>
+          <input class="field" type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="email" required>
+        </div>
+        <textarea class="field" name="message" rows="4" placeholder="Message" aria-label="Message" required></textarea>
+        <label class="flex items-start gap-3 text-sm"><input type="checkbox" name="newsletter" checked class="mt-1 accent-white">Subscribe to Apzem's newsletter for new tracks and beat drops</label>
+        <button class="btn-w w-full disabled:opacity-50">Send Message</button>
+        <p id="status" role="status" class="text-center text-sm text-white"></p>
+      </form>
+    </div>
+
+    <div class="card mx-auto mt-4 flex max-w-2xl items-center justify-between gap-3 px-6 py-4">
+      <span class="font-display text-white">@apzem.mp3</span>
+      <button id="copy" class="btn-d !py-2"><i class="fa-regular fa-copy"></i><span aria-live="polite">Copy handle</span></button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="border-t border-line py-10 text-sm">
+  <div class="wrap flex flex-col items-center gap-5 md:flex-row md:justify-between">
+    <div class="flex items-center gap-3"><svg class="h-6 w-[97px] text-white" aria-label="Apzem"><use href="#logo"/></svg><span>Odisha, India</span></div>
+    <nav class="flex gap-5"><a href="#home" class="hover:text-white">Home</a><a href="#about" class="hover:text-white">About Me</a><a href="#music" class="hover:text-white">Music</a><a href="#connect" class="hover:text-white">Connect</a></nav>
+    <p>© <span id="year"></span> Apzem</p>
+  </div>
+</footer>
+
+<script>
+const $ = id => document.getElementById(id);
+$('year').textContent = new Date().getFullYear();
+
+const menu = $('menu'), menuBtn = $('menuBtn');
+function setMenu(open){
+  menu.classList.toggle('hidden', !open);
+  menuBtn.setAttribute('aria-expanded', open);
+  menuBtn.innerHTML = `<i class="fa-solid fa-${open ? 'xmark' : 'bars'}"></i>`;
+}
+menuBtn.onclick = () => setMenu(menu.classList.contains('hidden'));
+menu.querySelectorAll('a').forEach(a => a.onclick = () => setMenu(false));
+
+// Paste your form service URL here (e.g. from Formspree) to receive messages
+const FORM_ENDPOINT = '';
+
+$('form').onsubmit = async e => {
+  e.preventDefault();
+  const form = e.target, status = $('status'), btn = form.querySelector('button');
+  if (!FORM_ENDPOINT) {
+    status.textContent = 'This form isn’t connected yet. Please DM @apzem.mp3 on Instagram.';
+    return;
+  }
+  btn.disabled = true; status.textContent = 'Sending…';
+  try {
+    const res = await fetch(FORM_ENDPOINT, {method:'POST', body:new FormData(form), headers:{Accept:'application/json'}});
+    if (!res.ok) throw new Error();
+    form.reset();
+    status.textContent = 'Message sent. Thanks for reaching out!';
+  } catch {
+    status.textContent = 'Couldn’t send. Please try again or DM @apzem.mp3.';
+  }
+  btn.disabled = false;
+};
+
+$('copy').onclick = async () => {
+  const label = $('copy').querySelector('span');
+  try { await navigator.clipboard.writeText('@apzem.mp3'); label.textContent = 'Copied!'; }
+  catch { label.textContent = 'Press and hold the handle to copy'; }
+  setTimeout(() => label.textContent = 'Copy handle', 2000);
+};
+</script>
+</body>
+</html>
